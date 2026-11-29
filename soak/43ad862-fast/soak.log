@@ -2,18 +2,18 @@ soak: 24.00 h of show time at 5.0× (about 4.80 h real)
 soak: 0.00 h show, 23 MB, 0 takes
 soak: 2.50 h show, 24 MB, 680 takes
 soak: 5.00 h show, 25 MB, 1360 takes
-soak: 7.50 h show, 26 MB, 2040 takes
-soak: 10.00 h show, 26 MB, 2720 takes
-soak: 12.50 h show, 26 MB, 3399 takes
-soak: 15.00 h show, 24 MB, 4078 takes
-soak: 17.50 h show, 24 MB, 4755 takes
-soak: 20.00 h show, 25 MB, 5431 takes
-soak: 22.50 h show, 25 MB, 6106 takes
+soak: 7.50 h show, 25 MB, 2040 takes
+soak: 10.00 h show, 25 MB, 2719 takes
+soak: 12.50 h show, 25 MB, 3398 takes
+soak: 15.00 h show, 25 MB, 4076 takes
+soak: 17.50 h show, 25 MB, 4754 takes
+soak: 20.00 h show, 25 MB, 5430 takes
+soak: 22.50 h show, 25 MB, 6105 takes
 Ran 24.00 h of show time in 4.80 h real at 5.0×.
-Memory: 26 MB after the first quarter, 25 MB at the end (peak 26 MB): -0.2 MB, -0.01 MB per show hour.
-Scripted takes: 6508 (1618 in the last quarter).
+Memory: 25 MB after the first quarter, 25 MB at the end (peak 26 MB): +0.0 MB, +0.00 MB per show hour.
+Scripted takes: 6507 (1617 in the last quarter).
 Longest stretch without a take: 0 show minutes.
-Take timing (show ms after plan): median 141.3, 99th percentile 2229.7, latest 5203.2, earliest -40.2; limit 206.7.
-FAIL: 99% of takes should land within 207 ms; the 99th percentile was 2230 ms
-FAIL: a take landed 40 ms early
+Take timing (show ms after plan): median 127.7, 99th percentile 1603.9, latest 5407.0, earliest -9.3; limit 206.7.
+FAIL: 99% of takes should land within 207 ms; the 99th percentile was 1604 ms
+FAIL: a take landed 9 ms early
 FAIL
