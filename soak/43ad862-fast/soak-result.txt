@@ -1,8 +1,8 @@
 Ran 24.00 h of show time in 4.80 h real at 5.0×.
-Memory: 25 MB after the first quarter, 25 MB at the end (peak 26 MB): +0.0 MB, +0.00 MB per show hour.
-Scripted takes: 6507 (1617 in the last quarter).
+Memory: 24 MB after the first quarter, 24 MB at the end (peak 25 MB): +0.0 MB, +0.00 MB per show hour.
+Scripted takes: 6505 (1617 in the last quarter).
 Longest stretch without a take: 0 show minutes.
-Take timing (show ms after plan): median 127.7, 99th percentile 1603.9, latest 5407.0, earliest -9.3; limit 206.7.
-FAIL: 99% of takes should land within 207 ms; the 99th percentile was 1604 ms
-FAIL: a take landed 9 ms early
+Take timing (show ms after plan): median 150.7, 99th percentile 2425.6, latest 6792.3, earliest -10.9; limit 206.7.
+FAIL: 99% of takes should land within 207 ms; the 99th percentile was 2426 ms
+FAIL: a take landed 11 ms early
 FAIL
